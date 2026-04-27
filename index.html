@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>JavaScript; Ejemplo 1</h1>
+    </header>
+    <nav>
+
+    </nav>
+    <main>
+        <button type="button" onclick="document.getElementById('mensaje').innerHTML='hola'">
+            Información
+        </button>
+        <p onclick="document.getElementById('mensaje').innerHTML='clic en parrafo'">
+            clic en este parrafo
+        </p>
+        <div ondblclick="document.getElementById('mensaje').innerHTML='Doble clic'">
+            haz doble clic
+        </div>
+        <section id="mensaje">
+            aqui aparecera el mensaje al dar clic en el boton.
+        </section>
+    </main>
+</body>
+</html>
